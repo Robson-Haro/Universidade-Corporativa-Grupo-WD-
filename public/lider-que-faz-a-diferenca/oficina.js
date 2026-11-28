@@ -1,16 +1,29 @@
-const player = document.querySelector('#screen');
+const player = document.querySelector('video');
 if (player) {
-  for (const button of document.querySelectorAll('[data-film]')) {
-    button.addEventListener('click', () => {
-      const number = button.dataset.film;
-      player.pause();
-      player.poster = 'capa-' + number + '.jpg';
-      player.src = 'video-' + number + '.mp4';
-      player.setAttribute('aria-label', 'Vídeo ' + number);
-      for (const option of document.querySelectorAll('[data-film]')) option.setAttribute('aria-pressed', String(option === button));
-      player.load();
+  const start = document.querySelector('#start-media');
+  const options = Array.from(document.querySelectorAll('[data-film]'));
+  let active = 0;
+  function play() {
+    player.play().catch(error => {
+      if (error.name !== 'AbortError') start.hidden = false;
     });
   }
+  function select(index) {
+    active = index;
+    const number = options[index].dataset.film;
+    player.poster = 'capa-' + number + '.jpg';
+    player.src = 'video-' + number + '.mp4';
+    player.setAttribute('aria-label', 'Vídeo ' + number);
+    options.forEach((option, i) => option.setAttribute('aria-pressed', String(i === index)));
+    play();
+  }
+  options.forEach((button, i) => button.addEventListener('click', () => select(i)));
+  player.addEventListener('playing', () => { start.hidden = true; });
+  player.addEventListener('ended', () => {
+    if (active + 1 < options.length) select(active + 1);
+  });
+  start.addEventListener('click', play);
+  play();
 }
 const plan = document.querySelector('#plan');
 if (plan) {

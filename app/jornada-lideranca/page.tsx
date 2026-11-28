@@ -83,7 +83,7 @@ export default function JornadaLiderancaPage() {
           <article className="uc-module-panel">
             <span className="uc-pill">Módulo 4</span>
             <h2>Líder que faz a diferença</h2>
-            <p>Oficina de 3 horas sobre indicadores de facilities, investigação de falhas e o projeto Posto Premium.</p>
+            <p>Oficina de 4 horas sobre indicadores de facilities, investigação de falhas e o projeto Posto Premium.</p>
             <div className="uc-module-actions"><Link className="uc-button uc-button-primary" href="/jornada-lideranca/modulo-4">Entrar no módulo</Link></div>
           </article>
         </section>
