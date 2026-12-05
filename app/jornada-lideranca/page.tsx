@@ -19,19 +19,17 @@ export default function JornadaLiderancaPage() {
   }, []);
 
   return (
-    <main className="uc-page">
+    <main className="uc-page wd-journey">
       <div className="uc-inner">
         <Link className="uc-back" href="/">
           ← Universidade Corporativa
         </Link>
 
         <section className="uc-inner-hero">
-          <span className="uc-kicker">Jornada do Conhecimento · Trilha ativa</span>
+          <span className="uc-kicker">Universidade Corporativa do Grupo WD</span>
           <h1>Jornada de Liderança</h1>
           <p>
-            Quatro módulos separados, cada um com acesso próprio ao conteúdo completo,
-            incluindo aulas, vídeos e atividades. As avaliações e a certificação
-            disponíveis correspondem aos módulos 1 e 2.
+            Escolha um dos quatro módulos para acessar as aulas e atividades. Os módulos 1 e 2 também têm avaliação e certificado.
           </p>
         </section>
 
@@ -48,11 +46,12 @@ export default function JornadaLiderancaPage() {
                 </p>
                 <p>{module.description}</p>
 
+                <details><summary>Ver temas do módulo {module.number}</summary>
                 <ul className="uc-topic-list">
                   {module.topics.map((topic) => (
                     <li key={topic}>{topic}</li>
                   ))}
-                </ul>
+                </ul></details>
 
                 <p>
                   <strong>Status:</strong>{" "}
@@ -84,6 +83,7 @@ export default function JornadaLiderancaPage() {
             <span className="uc-pill">Módulo 4</span>
             <h2>Líder que faz a diferença</h2>
             <p>Oficina de 4 horas sobre indicadores de facilities, investigação de falhas e o projeto Posto Premium.</p>
+            <details><summary>Ver temas do módulo 4</summary><ul className="uc-topic-list"><li>Ishikawa, Pareto e PDCA</li><li>Indicadores de facilities</li><li>FOFA e ação da squad no posto</li></ul></details>
             <div className="uc-module-actions"><Link className="uc-button uc-button-primary" href="/jornada-lideranca/modulo-4">Entrar no módulo</Link></div>
           </article>
         </section>
