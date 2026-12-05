@@ -2690,3 +2690,12 @@ a {
 .wd-journey .uc-course-card a,.wd-journey .uc-back {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
 .wd-journey :is(a,summary):focus-visible {outline:3px solid #be711d;outline-offset:4px}
 @media(max-width:700px){.wd-journey .uc-course-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Os cartões da mesma linha compartilham a altura das duas ações. */
+@media (min-width:600px) {
+  .wd-journey .uc-module-actions {
+    display:grid;
+    grid-template-rows:repeat(2,minmax(3.25em,auto));
+    align-items:stretch;
+  }
+}
