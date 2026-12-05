@@ -2641,3 +2641,22 @@ a {
 }
 .wduni-hero-image img { object-position: center top; }
 .wduni-image-caption { left: 13%; right: 13%; }
+
+/* A Jornada distribui os quatro módulos por toda a largura do catálogo. */
+.uc-inner:has(> .uc-module-grid[aria-label="Módulos da Jornada de Liderança"]) {
+  width: calc(100% - clamp(24px, 3vw, 64px));
+  max-width: none;
+}
+.uc-module-grid[aria-label="Módulos da Jornada de Liderança"] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 959px) {
+  .uc-module-grid[aria-label="Módulos da Jornada de Liderança"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599px) {
+  .uc-module-grid[aria-label="Módulos da Jornada de Liderança"] {
+    grid-template-columns: 1fr;
+  }
+}
