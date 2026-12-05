@@ -2660,3 +2660,33 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* Leitura da Jornada no projetor, com zoom e em telas menores. */
+.wd-journey { font-family:system-ui, sans-serif; color:#172d35; }
+.wd-journey .uc-inner-hero { background:linear-gradient(115deg,#102932,#205048); color:white; }
+.wd-journey .uc-inner-hero h1 {font-size:clamp(2.65rem,4.7vw,5.5rem);line-height:1.08}
+.wd-journey .uc-inner-hero p,.wd-journey .uc-module-panel p,.wd-journey .uc-course-card p {
+  font-size:clamp(1.25rem,1.45vw,1.8rem);line-height:1.5;
+}
+.wd-journey .uc-inner-hero p {color:#effaf4;max-width:68ch}
+.wd-journey .uc-back,.wd-journey .uc-kicker {font-size:1.125rem;line-height:1.5;letter-spacing:.025em}
+.wd-journey .uc-kicker {color:#b7efd2}
+.wd-journey .uc-module-grid {align-items:stretch}
+.wd-journey .uc-module-panel {min-width:0;display:flex;flex-direction:column;gap:.8rem;padding:clamp(1rem,1.5vw,2rem);background:#fff;color:#172d35;border:1px solid #bccdc8;border-top:5px solid #326753;border-radius:18px}
+.wd-journey .uc-module-panel h2,.wd-journey .uc-course-card h3 {font-family:inherit;font-size:clamp(1.75rem,2vw,2.8rem);letter-spacing:-.035em;line-height:1.15;font-weight:730;margin:.2em 0;overflow-wrap:anywhere}
+.wd-journey .uc-module-panel p,.wd-journey .uc-course-card p {color:#243c41;margin:0}
+.wd-journey .uc-pill {display:inline-block;background:#e1efe8;color:#194632;font-size:1.05rem;letter-spacing:.02em;line-height:1.4;padding:.35em .7em;text-transform:none}
+.wd-journey details {border-block:1px solid #c8d8d1}
+.wd-journey summary,.wd-journey .uc-topic-list li,.wd-journey .uc-button,.wd-journey .uc-course-card a {font-family:inherit;font-size:clamp(1.125rem,1.25vw,1.55rem);line-height:1.4}
+.wd-journey summary {padding:.7em 0;font-weight:650;color:#205440;cursor:pointer}
+.wd-journey .uc-topic-list {display:block;list-style:disc;margin:.2rem 0 1rem;padding-left:1.35em}
+.wd-journey .uc-topic-list li {background:transparent;padding:.23em 0}
+.wd-journey .uc-module-actions {margin-top:auto;display:flex;flex-direction:column;align-items:stretch;gap:.5rem}
+.wd-journey .uc-button {min-height:48px;padding:.6em .65em;text-align:center;font-weight:700;white-space:normal}
+.wd-journey .uc-button-primary {color:white;background:#184837}
+.wd-journey .uc-button-secondary {color:#174332;border:1px solid #648574;background:white}
+.wd-journey .uc-course-card {gap:.65rem;min-height:0}
+.wd-journey .uc-course-card-dark p {color:#f0f5f2}
+.wd-journey .uc-course-card a,.wd-journey .uc-back {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+.wd-journey :is(a,summary):focus-visible {outline:3px solid #be711d;outline-offset:4px}
+@media(max-width:700px){.wd-journey .uc-course-grid{grid-template-columns:minmax(0,1fr)}}
